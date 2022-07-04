@@ -5,6 +5,7 @@
 - [ ] Change wording from "Difference" to "Spread"
 - [ ] Multi-threading as option
 - [ ] Converter from *Fahrenheit* to *Celsius*
+- [ ] Add compare/equals for models to simplify test cases
 
 
 ## Open Issues

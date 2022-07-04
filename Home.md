@@ -11,6 +11,8 @@
 
 ## Datasets
 
+We analyzed the datasets and identified constrained for some of the variables. The background is that it should be avoided to process false data. Using a validation, the process "detects" if, e.g., a sensor would be defect or a dataset has been manipulated and avoids processing such data.
+
 **Weather Dataset**  
 
 - Temperatures are measured in Fahrenheit ($\texttt{°F}$)

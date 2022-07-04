@@ -7,6 +7,8 @@ Furthermore, we added support for the new model in the `RecordFactory`.
 
 Nevertheless, we started by implementing the test cases for creating a `FootballRecord`. Then create full model and make the adaptions as described above. Honestly, we also directly implemented the interface `Record` and related tests for the `FootballRecord` in this iteration.
 
+We avoided to implement the `Record` interface as generic interface regarding the `getId()` interface to reduce complexity of the code.
+
 **TLDR: Changes**
 - add model for `FootballRecord`
 - add support for `FootballRecord` to `RecordFactory`

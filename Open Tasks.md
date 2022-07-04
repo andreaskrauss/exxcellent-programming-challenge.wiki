@@ -6,6 +6,7 @@
 - [ ] Multi-threading as option
 - [ ] Converter from *Fahrenheit* to *Celsius*
 - [ ] Add compare/equals for models to simplify test cases
+- [ ] Refactor limits for temperatures by changing names to uppercase
 
 
 ## Open Issues

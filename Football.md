@@ -1,5 +1,3 @@
-# Football Challenge
-
 The aim is to expand the program that supports the "Weather Challenge" to also process a football statistic.
 
 ## Micro Iteration 1 - Add Modell

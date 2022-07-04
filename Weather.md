@@ -1,5 +1,3 @@
-# Task 1 - Weather
-
 > Please note that we shortened "Temperature" using "Temp", e.g., in parameter lists.
 
 ## Micro Iteration 1 - Create TemperatureRecord
